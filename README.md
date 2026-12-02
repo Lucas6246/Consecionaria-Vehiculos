@@ -1,4 +1,4 @@
-<img width="1916" height="1030" alt="altavehiculos" src="https://github.com/user-attachments/assets/90407e92-9040-4e75-b7de-18e5c280946b" />
+
 Consecionaria Vehículos
 
 Sistema de gestión de vehículos desarrollado en **Java**, utilizando **Programación Orientada a Objetos (POO)**, **JPA** y **MySQL**.
