@@ -1,3 +1,4 @@
+<img width="1916" height="1030" alt="altavehiculos" src="https://github.com/user-attachments/assets/90407e92-9040-4e75-b7de-18e5c280946b" />
 Consecionaria Vehículos
 
 Sistema de gestión de vehículos desarrollado en **Java**, utilizando **Programación Orientada a Objetos (POO)**, **JPA** y **MySQL**.
@@ -104,15 +105,15 @@ Ejecutar la clase principal del proyecto para iniciar la aplicación.
 
 ### Pantalla principal
 
-<!-- Agregar captura de la pantalla principal -->
+<img width="1919" height="1028" alt="pantallaprinc" src="https://github.com/user-attachments/assets/e79da887-23fa-4338-911b-e10727c61c7f" />
 
 ### Alta de vehículos
 
-<!-- Agregar captura -->
+<img width="1916" height="1030" alt="altavehiculos" src="https://github.com/user-attachments/assets/07cf1371-76de-42b3-8e57-16379ed719fc" />
 
 ### Consulta, edición y eliminación
 
-<!-- Agregar captura -->
+<img width="761" height="561" alt="consulta" src="https://github.com/user-attachments/assets/7e68b277-5a83-431d-b4dd-6350c3bfaae2" />
 
 Objetivo del proyecto
 
